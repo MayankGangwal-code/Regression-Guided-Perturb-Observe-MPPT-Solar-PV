@@ -1,0 +1,5 @@
+Metric,PandO,Hybrid,Change
+MPPT efficiency [%],96.723,99.93,3.207
+Energy harvested [J],2795.869,2888.575,92.706
+Avg settling time [s],0.285,0.005,-0.28
+Steady-state power ripple [W],0.107,0.005,-0.102
